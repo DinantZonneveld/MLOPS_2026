@@ -1,7 +1,4 @@
-__pycache__/
-*.pyc
-experiments/logs/
-experiments/results/
-.env
-.DS_Store
-*.egg-info/
+venv/
+data/
+*.h5
+*.zip
